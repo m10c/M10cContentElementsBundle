@@ -12,7 +12,7 @@ final class BlockTypeListTest extends ContentElementsTestCase
 
         self::assertResponseIsSuccessful();
         self::assertJsonContains([
-            'totalItems' => 2,
+            'totalItems' => 3,
             'member' => [
                 [
                     'key' => 'hero',
@@ -20,6 +20,14 @@ final class BlockTypeListTest extends ContentElementsTestCase
                     'fields' => [
                         'headline' => ['kind' => 'text', 'label' => 'Headline', 'maxLength' => 255],
                         'subhead' => ['kind' => 'textarea', 'label' => 'Subhead', 'maxLength' => 500],
+                    ],
+                ],
+                [
+                    '@id' => '/block_types/promo.Top_banner',
+                    'key' => 'promo.Top_banner',
+                    'label' => 'Promo banner',
+                    'fields' => [
+                        'title' => ['kind' => 'text', 'label' => 'Title', 'maxLength' => 255],
                     ],
                 ],
                 [
