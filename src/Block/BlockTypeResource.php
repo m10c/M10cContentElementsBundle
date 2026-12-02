@@ -11,6 +11,7 @@ use Symfony\Component\Serializer\Attribute as Serializer;
 
 #[ApiResource(
     shortName: 'BlockType',
+    requirements: ['key' => '[A-Za-z0-9._-]+'],
     normalizationContext: ['groups' => ['ContentElements:BlockType:V']],
     operations: [
         new GetCollection(
