@@ -23,9 +23,9 @@ final class BlockTypeListTest extends ContentElementsTestCase
                     ],
                 ],
                 [
-                    '@id' => '/block_types/promo.Top_banner',
-                    'key' => 'promo.Top_banner',
-                    'label' => 'Promo banner',
+                    '@id' => '/block_types/promo.top-banner',
+                    'key' => 'promo.top-banner',
+                    'label' => 'Top banner',
                     'fields' => [
                         'title' => ['kind' => 'text', 'label' => 'Title', 'maxLength' => 255],
                     ],
